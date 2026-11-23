@@ -1,0 +1,109 @@
+@import 'tailwindcss';
+@import 'tw-animate-css';
+@import 'shadcn/tailwind.css';
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --font-sans: var(--font-rubik), 'Rubik', ui-sans-serif, system-ui, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, monospace;
+  --color-highlight: var(--highlight);
+  --color-warning: var(--warning);
+  --color-sidebar-ring: var(--sidebar-ring);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar: var(--sidebar);
+  --color-chart-5: var(--chart-5);
+  --color-chart-4: var(--chart-4);
+  --color-chart-3: var(--chart-3);
+  --color-chart-2: var(--chart-2);
+  --color-chart-1: var(--chart-1);
+  --color-ring: var(--ring);
+  --color-input: var(--input);
+  --color-border: var(--border);
+  --color-destructive: var(--destructive);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent: var(--accent);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-muted: var(--muted);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary: var(--secondary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary: var(--primary);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-popover: var(--popover);
+  --color-card-foreground: var(--card-foreground);
+  --color-card: var(--card);
+  --color-foreground: var(--foreground);
+  --color-background: var(--background);
+  --radius-sm: calc(var(--radius) * 0.6);
+  --radius-md: calc(var(--radius) * 0.8);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) * 1.4);
+  --radius-2xl: calc(var(--radius) * 1.8);
+  --radius-3xl: calc(var(--radius) * 2.2);
+  --radius-4xl: calc(var(--radius) * 2.6);
+}
+
+/* Dark by default. Primary is Verde da Sorte (#2D525A). */
+:root {
+  color-scheme: dark;
+  --background: #090c0d;
+  --foreground: #eef3f4;
+  --card: #111517;
+  --card-foreground: #eef3f4;
+  --popover: #141a1c;
+  --popover-foreground: #eef3f4;
+  --primary: #2d525a;
+  --primary-foreground: #f2fafb;
+  --secondary: #1a2124;
+  --secondary-foreground: #dfe8ea;
+  --muted: #181e20;
+  --muted-foreground: #8a999d;
+  --accent: #1f292c;
+  --accent-foreground: #eef3f4;
+  --destructive: #e0685c;
+  --border: #20282b;
+  --input: #2a3438;
+  --ring: #4f8791;
+  --highlight: #86bcc6;
+  --warning: #d9a448;
+  --chart-1: #3f8190;
+  --chart-2: #d9a448;
+  --chart-3: #86bcc6;
+  --chart-4: #8a999d;
+  --chart-5: #2d525a;
+  --radius: 0.75rem;
+  --sidebar: #0c1011;
+  --sidebar-foreground: #dfe8ea;
+  --sidebar-primary: #2d525a;
+  --sidebar-primary-foreground: #f2fafb;
+  --sidebar-accent: #172023;
+  --sidebar-accent-foreground: #eef3f4;
+  --sidebar-border: #20282b;
+  --sidebar-ring: #4f8791;
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  html {
+    @apply bg-background;
+  }
+  body {
+    @apply bg-background text-foreground font-sans;
+  }
+  input[type='number']::-webkit-outer-spin-button,
+  input[type='number']::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+  }
+  input[type='number'] {
+    -moz-appearance: textfield;
+  }
+}
